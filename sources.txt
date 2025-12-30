@@ -1,0 +1,17 @@
+C:\Users\HP\Desktop\java\src\db\ChatDAO.java
+C:\Users\HP\Desktop\java\src\db\DatabaseManager.java
+C:\Users\HP\Desktop\java\src\db\ProjectDAO.java
+C:\Users\HP\Desktop\java\src\db\SubjectDAO.java
+C:\Users\HP\Desktop\java\src\db\UserDAO.java
+C:\Users\HP\Desktop\java\src\models\Message.java
+C:\Users\HP\Desktop\java\src\models\Professor.java
+C:\Users\HP\Desktop\java\src\models\Project.java
+C:\Users\HP\Desktop\java\src\models\Student.java
+C:\Users\HP\Desktop\java\src\models\Subject.java
+C:\Users\HP\Desktop\java\src\models\Supervisor.java
+C:\Users\HP\Desktop\java\src\models\User.java
+C:\Users\HP\Desktop\java\src\ui\ChatPanel.java
+C:\Users\HP\Desktop\java\src\ui\LoginPanel.java
+C:\Users\HP\Desktop\java\src\ui\MainApp.java
+C:\Users\HP\Desktop\java\src\ui\StudentDashboard.java
+C:\Users\HP\Desktop\java\src\ui\SupervisorDashboard.java
